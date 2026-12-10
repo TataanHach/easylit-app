@@ -40,7 +40,7 @@
   font-size: 36px; font-weight: 700; line-height: 1.18; letter-spacing: -0.025em;
   margin-bottom: 16px; max-width: 20ch; text-wrap: balance;
 }
-.auth-brand-mid > p { font-size: 17px; color: rgba(255, 255, 255, 0.86); max-width: 40ch; line-height: 1.6; text-wrap: pretty; }
+.auth-brand-mid > p { font-size: 25px; color: rgba(255, 255, 255, 0.86); max-width: 40ch; line-height: 1.6; text-wrap: pretty; }
 .auth-points {
   list-style: none; margin-top: 32px; padding-top: 28px; max-width: 420px;
   border-top: 1px solid rgba(255, 255, 255, 0.18);
